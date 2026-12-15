@@ -55,13 +55,13 @@ create one listing every PR of the chain, bottom first (`gh api --method POST re
 
 ## CI (`.github/workflows/ci.yml`)
 
-Runs on every pull request (a newer push cancels the older run) and every push to `main`. Godot 4.7.2 .NET and .NET
+Runs on every pull request (a newer push cancels the older run) and every push to `main`. Godot 4.8 .NET and .NET
 10 are installed by the shared `.github/actions/setup-godot` action (inputs: version, export templates; cached).
 
 | Job | What it does |
 |---|---|
 | `unit-tests` | `tools/run/test.sh unit --no-clean` and `tools/run/test.sh launcher --no-clean` (`tests/test_run_scripts.py`, Bash and pwsh) |
-| `art-tests` | `tools/run/test.sh art --no-clean` (Python 3.14, Pillow, NumPy) |
+| `art-tests` | `tools/run/test.sh art --no-clean` (Python 3.15, Pillow, NumPy) |
 | `godot-tests (<suite>)` | `autoplay`, `settings`, `pause`, `walk`, `playthrough` under xvfb; uploads logs/screenshots on failure |
 | `export (linux / windows)` | Exports both presets as the release does; checks the .NET data folder; builds the AppImage and the Windows installer (`tools/package/`); the Linux build runs `--walk-test` from the AppImage; checks the icon frames in the `.exe`; validates, installs and uninstalls the desktop entry |
 | `android-export` | Exports the `Android` preset to an APK signed with a throwaway debug key (`tools/package/android-*.sh`); checks the C# assembly is inside and the signature verifies; uploads `android-apk` (7 days) to sideload for testing |
@@ -145,7 +145,7 @@ godot_console --path . --headless --export-release "Windows Desktop" build\windo
 ### Android
 
 The `Android` preset (`build/android/Repentance.apk`) builds an arm64-v8a APK from Godot's prebuilt template (no
-Gradle, so no AAB / Play Store build). C# on Android is experimental in Godot 4.7 but works for this game. Its prebuilt template only runs `net9.0`, so the
+Gradle, so no AAB / Play Store build). C# on Android is experimental in Godot 4.8 but works for this game. Its prebuilt template only runs `net9.0`, so the
 three game projects switch to `net9.0` when Godot builds them for Android (`GodotTargetPlatform == android`): code
 must not use .NET 10-only APIs, and the .NET 10 SDK builds it without a separate .NET 9 install. On Linux a headless
 `--import` logs `EditorSettings not instantiated yet ... export/android/...` (`shutdown_adb_on_exit`, sometimes `android_sdk_path`) as

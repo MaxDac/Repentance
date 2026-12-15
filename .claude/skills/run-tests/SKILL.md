@@ -1,6 +1,6 @@
 ---
 name: run-tests
-description: Build, import, run and test Repentance (Godot 4.7 .NET) locally ONLY when the user explicitly asks - run a suite, film mode (any speed, ending or start chapter), or capture what the game draws - and pick which suites cover a change. Never run tests on your own before a PR; CI runs them all (see pr-and-ci). Use when the user asks to run, test, play/watch the film, or look at the screen.
+description: Build, import, run and test Repentance (Godot 4.8 .NET) locally ONLY when the user explicitly asks - run a suite, film mode (any speed, ending or start chapter), or capture what the game draws - and pick which suites cover a change. Never run tests on your own before a PR; CI runs them all (see pr-and-ci). Use when the user asks to run, test, play/watch the film, or look at the screen.
 ---
 
 # Running and testing Repentance

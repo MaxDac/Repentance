@@ -1,6 +1,6 @@
 # Agent rules
 
-Godot 4.7 .NET / C# / Ink. Shared rules for Copilot and Claude Code (`CLAUDE.md` imports this file).
+Godot 4.8 .NET / C# / Ink. Shared rules for Copilot and Claude Code (`CLAUDE.md` imports this file).
 [Developer guide](docs/README.md). Skills for both agents: `.claude/skills/`.
 
 | Task | Skill | Docs |

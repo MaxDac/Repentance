@@ -109,7 +109,7 @@ shutdown disposes only the wrappers C# still holds, so one collected but not yet
 allocations of type GodotShape2D were leaked") or is finalized mid-teardown. Dispose wrappers of scene-owned
 resources you only read, as `Hotspot.ShapeRect` does. Don't drop a `GD.Load` result a later load can revive: Godot's
 resource cache does not own it, so the GC can collect its wrapper, and if a load revives the cached resource before
-the finalizer runs, Godot 4.7.2 keeps a dead GC handle and logs `Handle is not initialized` from
+the finalizer runs, Godot 4.8 keeps a dead GC handle and logs `Handle is not initialized` from
 `SwapGCHandleForType` ([godot#124587](https://github.com/godotengine/godot/issues/124587)). Hold the wrapper and
 `Dispose` it when done, as `Game.RoomPackedScene` and `Game.ReleaseRoomScenes` do for room scenes. Art that rooms
 share (an actor's texture) can't be held that way, so `Game.FinalizeCollectedWrappers` runs the GC and waits for

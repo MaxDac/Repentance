@@ -17,7 +17,7 @@ Today, Daniel is clearing out the attic of the old house he just bought when he 
 a private eye. In 1927, Teddy Harrington III, heir to Harrington Steel, hired Micah to find his missing wife,
 Eleanor.
 
-Built with **Godot 4.7 (.NET)** and **C#**, with dialogue written in **Ink** (via GodotInk).
+Built with **Godot 4.8 (.NET)** and **C#**, with dialogue written in **Ink** (via GodotInk).
 
 ## Play
 

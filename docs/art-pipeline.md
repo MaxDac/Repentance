@@ -6,11 +6,11 @@ Python/Pillow painters in `tools/art/` generate committed art under `assets/art/
 ## Commands
 
 ```powershell
-py -3.14 -m pip install --upgrade pillow numpy
-py -3.14 tools\gen_art.py                   # everything
-py -3.14 tools\gen_art.py sprites motel     # some steps
-py -3.14 -m unittest discover -s tests\art -v
-py -3.14 tests\test_character_art.py
+py -3.15 -m pip install --upgrade pillow numpy
+py -3.15 tools\gen_art.py                   # everything
+py -3.15 tools\gen_art.py sprites motel     # some steps
+py -3.15 -m unittest discover -s tests\art -v
+py -3.15 tests\test_character_art.py
 ```
 
 Steps: `sprites`, `items`, `office`, `lobby`, `eleanor_room`, `speakeasy`, `alley`, `convent`, `convent_road`,
