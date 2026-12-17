@@ -3,7 +3,7 @@ description: Installs (and caches) the Godot .NET editor for Linux, optionally w
 
 inputs:
   version:
-    description: Godot version, e.g. 4.7.2
+    description: Godot version, e.g. 4.8
     required: true
   export-templates:
     description: Also install the .NET export templates ('true' or 'false')
@@ -15,7 +15,7 @@ runs:
   steps:
     - name: Cache Godot
       id: cache
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: |
           ~/godot

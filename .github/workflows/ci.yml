@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  GODOT_VERSION: 4.7.2
+  GODOT_VERSION: 4.8
   DOTNET_VERSION: 10.0.x
 
 jobs:
@@ -38,7 +38,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.14'
+          python-version: '3.15'
       - name: Art generator dependencies
         run: python -m pip install pillow numpy
       - name: Art tests

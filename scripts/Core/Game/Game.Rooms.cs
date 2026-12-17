@@ -112,7 +112,7 @@ public partial class Game
     /// Room scenes loaded through <see cref="RoomPackedScene"/>, held until <see cref="ReleaseRoomScenes"/> disposes
     /// them. Godot's resource cache does not own a loaded resource, so a dropped <c>GD.Load</c> result leaves the
     /// scene owned by a weak C# wrapper alone; if the GC collects it and the next load revives the cached scene
-    /// before its finaliser runs, Godot 4.7.2 keeps a dead GC handle and later logs "Handle is not initialized"
+    /// before its finaliser runs, Godot 4.8 keeps a dead GC handle and later logs "Handle is not initialized"
     /// (godotengine/godot#124587). Holding the wrapper and disposing it explicitly leaves no such window.
     /// </summary>
     private static readonly Dictionary<string, PackedScene> RoomScenes = new();

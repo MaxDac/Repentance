@@ -1,6 +1,6 @@
 # Developer documentation
 
-Godot 4.7 .NET, C# (.NET 10), Ink via GodotInk; 480x270, generated art and synthesized audio.
+Godot 4.8 .NET, C# (.NET 10), Ink via GodotInk; 480x270, generated art and synthesized audio.
 Project purpose and licence: [root README](../README.md). Player controls and settings: [Playing](playing.md).
 
 Normal play: `tools/run/game.sh` or `tools\run\game.ps1` cleans generated files, builds/imports and opens the
